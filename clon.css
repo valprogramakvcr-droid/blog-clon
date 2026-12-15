@@ -1,0 +1,146 @@
+/* ========== Variables ========== */
+:root {
+  --color-principal: #1a4a7a;
+  --color-fondo: #f5f5f5;
+  --color-texto: #222;
+  --color-borde: #d0d0d0;
+  --color-acento: #e63946;
+}
+
+/* ========== Reset básico ========== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+}
+
+/* ========== Tipografía ========== */
+h1 {
+  font-size: 2.5rem;
+  margin-top: 0;
+}
+
+h2, h3 {
+  color: var(--color-principal);
+}
+
+a {
+  color: var(--color-principal);
+}
+
+/* ========== Encabezado y menú (mobile-first) ========== */
+header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: var(--color-principal);
+  padding: 16px 24px;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a {
+  margin-right: 16px;
+}
+
+nav a:hover {
+  color: var(--color-acento);
+  text-decoration: underline;
+}
+
+/* ========== Contenido principal (mobile-first) ========== */
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.contenido {
+  flex: 1;
+}
+
+section {
+  margin-bottom: 32px;
+}
+
+/* ========== Tarjetas con Grid ========== */
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+article {
+  background-color: white;
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+article h3 {
+  margin-top: 0;
+}
+
+/* ========== Barra lateral ========== */
+aside {
+  flex: 0 0 auto;
+  background-color: #e8eef5;
+  border-left: 4px solid var(--color-principal);
+  padding: 16px;
+}
+
+aside h2 {
+  margin-top: 0;
+}
+
+/* ========== Pie de página ========== */
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--color-principal);
+  color: white;
+  padding: 16px;
+}
+
+footer p {
+  margin: 4px 0;
+}
+
+footer a {
+  color: white;
+}
+
+/* ========== Pantallas de 768px o más ========== */
+@media (min-width: 768px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  main {
+    flex-direction: row;
+  }
+
+  .contenido {
+    flex: 3;
+  }
+
+  aside {
+    flex: 1;
+  }
+}
